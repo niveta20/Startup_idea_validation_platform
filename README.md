@@ -1,0 +1,2 @@
+# Startup_idea_validation_platform
+Startup_idea_validation_platform
